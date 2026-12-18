@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q6 - Multiplication Table</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; padding: 30px; }
+    h1 { color: #1e3a8a; }
+    #output { background: white; width: 250px; margin: auto; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    p { font-size: 18px; margin: 6px 0; }
+  </style>
+</head>
+<body>
+
+  <h1>Multiplication Table (For Loop)</h1>
+  <div id="output"></div>
+
+  <script>
+    let num = Number(prompt("Enter a number:"));
+    let result = "<h2>Table of " + num + "</h2>";
+
+    for (let i = 1; i <= 10; i++) {
+      result += "<p>" + num + " x " + i + " = " + (num * i) + "</p>";
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q7 - Countdown</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; padding: 30px; }
+    h1 { color: #1e3a8a; }
+    #output { background: white; width: 250px; margin: auto; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    p { font-size: 20px; margin: 6px 0; }
+    .done { color: #16a34a; font-weight: bold; font-size: 24px; }
+  </style>
+</head>
+<body>
+
+  <h1>Countdown (While Loop)</h1>
+  <div id="output"></div>
+
+  <script>
+    let i = 10;
+    let result = "";
+
+    while (i >= 1) {
+      result += "<p>" + i + "</p>";
+      i--;
+    }
+
+    result += "<p class='done'>Happy Coding!</p>";
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+
+</body>
+</html>

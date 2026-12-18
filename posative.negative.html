@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q5 - Positive, Negative or Zero</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; padding: 30px; }
+    h1 { color: #1e3a8a; }
+    #output { background: white; width: 320px; margin: auto; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    p { font-size: 18px; }
+  </style>
+</head>
+<body>
+
+  <h1>Positive, Negative or Zero (For Loop)</h1>
+  <div id="output"></div>
+
+  <script>
+    let result = "";
+
+    for (let i = 1; i <= 5; i++) {
+      let num = Number(prompt("Enter number " + i + ":"));
+
+      if (num > 0) {
+        result += "<p>" + num + " is Positive</p>";
+      } else if (num < 0) {
+        result += "<p>" + num + " is Negative</p>";
+      } else {
+        result += "<p>" + num + " is Zero</p>";
+      }
+    }
+
+    document.getElementById("output").innerHTML = result;
+  </script>
+
+</body>
+</html>

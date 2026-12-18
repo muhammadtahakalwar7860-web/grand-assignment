@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f2fe;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .form-box {
+      background: white;
+      width: 90%;
+      max-width: 400px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    }
+    h2 { text-align: center; color: #0369a1; margin-top: 0; }
+    label { display: block; margin-top: 12px; font-weight: bold; color: #333; }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    input:focus, select:focus { border-color: #0369a1; outline: none; }
+    .gender label { display: inline; font-weight: normal; margin-right: 15px; }
+    .gender input { width: auto; }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #0369a1;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover { background: #075985; }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .form-box { padding: 15px; }
+      h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-box">
+    <h2>Registration Form</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" placeholder="Enter age" min="1" required>
+
+      <label>Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" id="male" value="Male" required><label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="Female"><label for="female">Female</label>
+      </div>
+
+      <label for="city">City</label>
+      <select id="city" required>
+        <option value="">Select city</option>
+        <option>Karachi</option>
+        <option>Lahore</option>
+        <option>Islamabad</option>
+        <option>Peshawar</option>
+        <option>Quetta</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

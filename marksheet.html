@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q3 - Marksheet</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; padding: 30px; }
+    h1 { color: #1e3a8a; }
+    table { margin: 20px auto; border-collapse: collapse; width: 350px; background: white; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    th, td { border: 1px solid #ccc; padding: 10px; }
+    th { background: #1e3a8a; color: white; }
+    .grade { font-weight: bold; color: #16a34a; }
+  </style>
+</head>
+<body>
+
+  <h1>Marksheet</h1>
+  <div id="output"></div>
+
+  <script>
+    let english = Number(prompt("Enter English marks (out of 100):"));
+    let math = Number(prompt("Enter Math marks (out of 100):"));
+    let computer = Number(prompt("Enter Computer marks (out of 100):"));
+
+    let total = 300;
+    let obtained = english + math + computer;
+    let percentage = (obtained / total) * 100;
+    let grade;
+
+    if (percentage >= 80) {
+      grade = "A+";
+    } else if (percentage >= 70) {
+      grade = "A";
+    } else if (percentage >= 60) {
+      grade = "B";
+    } else if (percentage >= 50) {
+      grade = "C";
+    } else {
+      grade = "Fail";
+    }
+
+    document.getElementById("output").innerHTML =
+      "<table>" +
+      "<tr><th>Subject</th><th>Marks</th></tr>" +
+      "<tr><td>English</td><td>" + english + "</td></tr>" +
+      "<tr><td>Math</td><td>" + math + "</td></tr>" +
+      "<tr><td>Computer</td><td>" + computer + "</td></tr>" +
+      "<tr><td><b>Total Marks</b></td><td>" + total + "</td></tr>" +
+      "<tr><td><b>Obtained Marks</b></td><td>" + obtained + "</td></tr>" +
+      "<tr><td><b>Percentage</b></td><td>" + percentage.toFixed(2) + "%</td></tr>" +
+      "<tr><td><b>Grade</b></td><td class='grade'>" + grade + "</td></tr>" +
+      "</table>";
+  </script>
+
+</body>
+</html>
